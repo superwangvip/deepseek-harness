@@ -1,0 +1,53 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "lib/types",
+    "tsBuildInfoFile": "lib/tsconfig.host.tsbuildinfo"
+  },
+  "files": [
+    "src/index.ts",
+    "src/types.ts",
+    "src/phases.ts",
+    "src/limits.ts",
+    "src/options.ts",
+    "src/host/types.ts",
+    "src/host/lines.ts",
+    "src/host/brief.ts",
+    "src/host/roadmap.ts",
+    "src/host/layout.ts",
+    "src/host/numbering.ts",
+    "src/host/templates.ts",
+    "src/host/queue.ts",
+    "src/host/lock.ts",
+    "src/host/io.ts",
+    "src/host/document.ts",
+    "src/host/operations.ts",
+    "src/host/snapshot.ts",
+    "src/host/watcher.ts",
+    "src/host/service.ts"
+  ],
+  "references": [
+    {
+      "path": "../../../vendor/cordis"
+    },
+    {
+      "path": "../../core/session"
+    },
+    {
+      "path": "../../fs/fs"
+    },
+    {
+      "path": "../../fs/fs-patch"
+    },
+    {
+      "path": "../../llm/llm"
+    },
+    {
+      "path": "../../sandbox/sandbox"
+    },
+    {
+      "path": "../../typert/protocol"
+    }
+  ]
+}

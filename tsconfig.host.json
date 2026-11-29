@@ -534,6 +534,7 @@
     { "path": "./packages/shell/tool-pwsh-persistent" },
     { "path": "./packages/experimental/tool-terminal" },
     { "path": "./packages/experimental/terminal-panel" },
+    { "path": "./packages/experimental/sdd-workbench/tsconfig.host.json" },
     { "path": "./packages/ptc-runtime/ptc-runtime" },
     { "path": "./packages/ptc-runtime/ptc-runtime-node" },
     { "path": "./packages/llm/llm-deepseek" },

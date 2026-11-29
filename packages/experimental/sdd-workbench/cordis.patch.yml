@@ -1,0 +1,3 @@
+- insert:
+    - id: optional-sdd-workbench
+      name: '@deepseek-ai/dsh-sdd-workbench'

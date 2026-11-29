@@ -1,0 +1,31 @@
+# Bilingual-pair consistency record for README.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write packages/experimental/sdd-workbench/README.md
+/:
+  en: 52d99e74eb201c99
+  zh: ad87aa2dc1879cda
+/deepseek-ai-dsh-sdd-workbench:
+  en: 89246b83230ee477
+  zh: 8e22eda593d62b49
+/deepseek-ai-dsh-sdd-workbench/summary:
+  en: 30d448ea9bcba0a8
+  zh: 2f95555ae5da615e
+/deepseek-ai-dsh-sdd-workbench/table-of-contents:
+  en: b563e4ec4727d0de
+  zh: 8a2b921dfab92ece
+/deepseek-ai-dsh-sdd-workbench/use-this-package:
+  en: 9d2f1a3b865e0e4b
+  zh: e0d7f76a83fab65e
+/deepseek-ai-dsh-sdd-workbench/understand-the-implementation:
+  en: fd95698adee98fe9
+  zh: 918d850ecd442734
+/deepseek-ai-dsh-sdd-workbench/further-exploration:
+  en: 71e1af86314e0d04
+  zh: 85cf50c416b6bfd0
+/deepseek-ai-dsh-sdd-workbench/model-experience:
+  en: 3c4be354338f1251
+  zh: f94b8dfda91bf79d
+/deepseek-ai-dsh-sdd-workbench/known-limitations-and-deferred-work:
+  en: 7962551ba6d5b9bf
+  zh: 5bc2079124979f7c
